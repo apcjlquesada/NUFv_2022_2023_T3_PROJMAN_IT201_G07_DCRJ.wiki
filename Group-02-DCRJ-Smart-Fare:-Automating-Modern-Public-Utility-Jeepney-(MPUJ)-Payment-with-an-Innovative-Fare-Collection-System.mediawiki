@@ -1,5 +1,5 @@
 =1. PROJECT TITLE=
-sjhkwjs
+<h2 style="text-align:center"> Smart Fare: Automating Modern Public Utility Jeepney (MPUJ) Payment with an Innovative Fare Collection System </h2>
 
 =2. PROJECT MEMBERS=
 
@@ -56,4 +56,4 @@ sjhkwjs
 ==6.3 Key Stakeholders==
 ==6.4 Stakeholder Analysis==
 ===Stakeholder Register===
-<h2 style="text-align:center"> DCRJ </h2>
+
