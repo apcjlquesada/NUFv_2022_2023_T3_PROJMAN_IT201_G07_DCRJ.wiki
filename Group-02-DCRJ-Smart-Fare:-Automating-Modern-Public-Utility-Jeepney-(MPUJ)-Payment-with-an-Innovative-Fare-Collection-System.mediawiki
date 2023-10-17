@@ -1,4 +1,4 @@
-=1. PROJECT TITLE=
+=Table of Contents=
 
 <h2 style="text-align:center"> DCRJ </h2>
 
