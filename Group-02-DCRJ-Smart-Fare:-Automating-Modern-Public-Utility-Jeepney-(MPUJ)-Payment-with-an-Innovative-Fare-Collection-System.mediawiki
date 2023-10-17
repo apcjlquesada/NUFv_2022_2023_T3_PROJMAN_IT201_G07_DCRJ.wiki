@@ -4,5 +4,11 @@
 =2. PROJECT MEMBERS=
 
 ==2.1 Project Professor==
+==2.2 Project Adviser==
+==2.3 Project Team==
+
+=3. COMPANY PROFILE=
+
+=4. BUSINESS CASE=
 
 <h2 style="text-align:center"> DCRJ </h2>
