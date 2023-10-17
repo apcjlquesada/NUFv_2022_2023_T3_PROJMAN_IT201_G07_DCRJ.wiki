@@ -2,8 +2,11 @@
 <h2 style="text-align:center"> Smart Fare: Automating Modern Public Utility Jeepney (MPUJ) Payment with an Innovative Fare Collection System </h2>
 
 =2. PROJECT MEMBERS=
-
 ==2.1 Project Professor==
+| NAME                    | EMAIL                         |
+| ----------------------- | ----------------------------- |
+| Jose Eugenio L. Quesada | jlquesada@student.apc.edu.ph  |
+
 ==2.2 Project Adviser==
 ==2.3 Project Team==
 
