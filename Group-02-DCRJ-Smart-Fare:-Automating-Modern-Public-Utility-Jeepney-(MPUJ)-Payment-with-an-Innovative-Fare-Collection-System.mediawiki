@@ -1,7 +1,8 @@
 =Table of Contents=
-
-<h2 style="text-align:center"> DCRJ </h2>
+=1. PROJECT TITLE=
 
 =2. PROJECT MEMBERS=
 
 ==2.1 Project Professor==
+
+<h2 style="text-align:center"> DCRJ </h2>
