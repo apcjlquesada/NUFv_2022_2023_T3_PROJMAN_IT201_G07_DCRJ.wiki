@@ -1,0 +1,372 @@
+=1. PROJECT TITLE=
+<h2 style="text-align:center"> Smart Fare: Automating Modern Public Utility Jeepney (MPUJ) Payment with an Innovative Fare Collection System </h2>
+
+=2. PROJECT MEMBERS=
+==2.1 Project Professor==
+{| class="wikitable" style="margin:auto"
+|-
+! NAME !! EMAIL 
+|-
+| Jose Eugenio L. Quesada || jlquesada@student.apc.edu.ph 
+|}
+
+==2.2 Project Adviser==
+{| class="wikitable" style="margin:auto"
+|-
+! NAME !! EMAIL 
+|-
+| Christopher T. Carpio || ctcarpio@nu-fairview.edu.ph 
+|}
+
+==2.3 Project Team==
+{| class="wikitable" style="margin:auto"
+|-
+! NAME !! ROLE !! EMAIL
+|-
+| Ronch Amos Chua || Project Manager || chuart@student.apc.edu.ph
+|-
+| Crisha Maye Baltazar || Product Engineer || baltazarco@student.apc.edu.ph
+|-
+| April Juliana Balunsong || Product Designer || balunsongaa@student.apc.edu.ph
+|-
+| Dominic T. Bacaling || Programmer || bacalingdt@student.apc.edu.ph
+|}
+
+=3. COMPANY PROFILE=
+{| class="wikitable" style="margin:auto"
+|-
+! Company Name: || NOVADECI - Novaliches Development Cooperative
+|-
+!  Company Logo: ||
+|-
+!  Address: || NOVADECI Main Office Bldg., 123 General Luis St., Brgy. Nagkaisang Nayon, Novaliches, Quezon City, Philippines
+|-
+!  Telephone Number: || 7576-2667 
+|-
+!  Line of Business: || Cooperative
+|-
+!  Type of Customers: || Home and Business Customers 
+|-
+!  Stakeholder: || Mr. Mark Anthony Quiñon 
+|-
+!  Number of Employees || 145 Employees (As of 2023)
+|}
+<div style="text-align:justify">
+Novaliches Development Cooperative (NOVADECI) is a multi-purpose type of cooperative initially registered as a Credit Union on September 3, 1976, with the name Novaliches Vendors Credit Union, Inc. organized by 15 organizers. Starting with P7,000.00 CAPITAL, it grew to thousands of members and millions of assets.
+NOVADECI is considered one of the top cooperatives in Metro Manila. It has two branches and five satellite offices run by young men and women of professional capabilities, efficiency, hardworking and with the spirit of voluntarism. Personnel are assigned in different departments to ensure efficient service to the cooperative's members and other stakeholders.
+</div>
+=4. BUSINESS CASE=
+==4.1 Executive Summary==
+Smart fare collection systems are transforming the way passengers pay for their rides, particularly within MODERN PUBLIC UTILITY JEEPNEYS (MPUJ). These systems empower commuters with the option to select their preferred payment method, whether it's using physical cash or an E-wallet, through kiosk machines inside the MPUJ, making fare payment more convenient. 
+
+By embracing this technology, numerous advantages emerge, including reduced reliance on cash transactions, enhanced efficiency, and a decrease in instances of fraud. Furthermore, it elevates the overall quality of customer service. Implementing the Smart Fare collection system is straightforward, seamlessly integrating it into existing transportation networks. This not only simplifies payment but also generates valuable data that can fine-tune service patterns, schedules, and pricing for the benefit of commuters. 
+
+Public transportation companies worldwide are adopting this concept to enhance service quality, cater to commuter preferences, and optimize operational costs. 
+===4.1.1 Issue===
+The operational problems faced by NOVADECI Transport Service may be attributed to its outdated manual fare-collecting method. The current system, which relies on physical paper tickets and manual validations, leads to extended waiting times during peak hours, resulting in delays and dissatisfaction among public transportation users. The lack of efficiency is a significant obstacle to the service's capacity to accommodate the increasing need for public transit and provide a smooth and uninterrupted client experience. The manual approach is susceptible to income leakage caused by fraudulent actions, threatening the business's long-term viability and reputation. The implementation of a modernized fare-collecting system would result in the optimization of operational processes and the improvement of cost-effectiveness. The growing discontent among customers about the cumbersome method is likely to result in a decline in ridership and pose a threat to the image of NOVADECI. The manual process tends to generate substantial amounts of paper waste. It heavily depends on energy-intensive practices, contradicting the escalating need for environmental sustainability. To tackle these concerns, NOVADECI Transport Service should consider the adoption of a Smart Fare Collection System. This system can optimize operational efficiency, mitigate revenue loss, boost customer satisfaction, and promote environmental sustainability. 
+===4.1.2 Anticipated Outcomes===
+Novaliches Development Cooperative (NOVADECI) Transport Service is expected to have a significant gain in terms of financial aspects and convenience to both the company and the passengers if the implementation of this project is to happen. The smart fare system could simplify revenue monitoring, eradicate cash, and advanced technology that allows the users to pay using their e-wallets while being able to choose their destination in the designated kiosk, making it more efficient and less time-consuming. On top of that, the system encourages using automated methods that are driver-centered and is also beneficial to the business itself. A user-friendly and structured system would be designed, developed, and implemented to facilitate the passengers’ fare collection and improve the service’s convenience, safety, and dependability for the client's customers. To sum it all up, the smart fare system aids the clients in achieving the business objectives without compromising the satisfaction of their customers. 
+===4.1.3 Recommendation===
+Our recommendation focuses on implementing an automated fare collection system, including incorporating Point-of-Sale (POS) inside Modern Public Utility Jeepneys. This system presents a contactless payment method that addresses current difficulties and provides various helpful features to improve the entire transportation experience for passengers. 
+===4.1.4 Justification===
+To assist our valued client, Novaliches Development Cooperative (NOVADECI), in streamlining and enhancing their transportation fare management, our team is committed to collaborating closely with them. We will collaboratively design, develop, and implement a highly efficient and intuitive system that will not only optimize the collection of fares but also provide commuters with a seamless and flexible experience. This innovative solution will empower passengers to easily select their destinations and conveniently choose between e-wallet or cash payment options, prioritizing user-friendliness, security, and reliability. Ultimately, our efforts will align with the client's business goals and cater to the diverse needs of their customers. 
+==4.2 Business Case Analysis Team==
+{| class="wikitable" style="margin:auto"
+|-
+! Roles !! Name 
+|-
+| Key Stakeholder/Project Sponsor  || Mr. Mark Anthony Quiñon  
+|-
+| Project Adviser || Mr. Christopher T. Carpio
+|-
+| Project Manager || Ronch Amos Chua 
+|-
+| Product Engineer || Crisha Maye Baltazar
+|-
+| Product Designer || April Juliana Balunsong 
+|-
+| Programer || Dominic T. Bacaling
+|}
+==4.3 Problem Definition==
+The current problems encountered by NOVADECI Transport Service are mainly attributed to the outdated structure of its manual fare-collecting system. The primary issue is the lack of efficiency shown by the manual method, resulting in extended lines for passengers, delays in operations, and an overall poor customer experience, particularly during periods of high demand. A further significant concern is the loss of income resulting from fraudulent practices such as counterfeiting and illegal entry inside the manual operational procedures, posing a danger to the financial viability of NOVADECI. Furthermore, the system's reliance on manual labor for collecting and validation processes results in significant operating expenses and poses management difficulties. Customer dissatisfaction is increasing due to passengers' increased demand for a seamless experience, which the existing system cannot provide. The discontent mentioned above can negatively influence the number of individuals using the transportation service and the overall standing of NOVADECI in the eyes of the public. 
+
+In conclusion, the use of manual systems conflicts with environmental sustainability objectives due to the generation of paper waste and the implementation of energy-intensive procedures. 
+
+Considering the challenges mentioned above, it is crucial to implement a Smart Fare Collection System, as it provides several benefits such as enhanced operational efficiency, safeguarding of income, decreased costs, heightened customer pleasure, and a commitment to environmental sustainability. This thesis aims to provide a persuasive argument for the adoption and execution of its proposed implementation. 
+===4.3.1 Problem Statement===
+The client, Novaliches Development Cooperative (NOVADECI), is facing the following problems: 
+
+*Currently, the NOVADECI cooperative transportation services only provide salaries to the drivers in accordance with the budget. 
+
+*The NOVADECI Cooperatives Modern Public Utility Jeepney drivers are having trouble computing and collecting fares from the passengers. 
+
+*The NOVADECI Cooperative is having difficulty keeping up with and managing the needs of monitoring the quotas of its Modern Public Utility Jeepney drivers. 
+===4.3.2 Organizational Impact===
+Implementing the Smart Fare Collecting System in Modern Public Utility Jeepney could have a big advantage for NOVADECI Cooperatives Transport Service. The Smart Fare Collecting System can monitor daily profits and combine devices that accept the e currency, which provisional authorities can monitor. Here are three key impacts: 
+
+*Enhanced Operational Efficiency: By streamlining the fare collection procedure, the system saves time and effort on human cash handling and ticket issuing. Shorter turnaround times for MPUJs might come from faster passenger boarding and disembarking due to this efficiency. Instead of managing monetary transactions, drivers may concentrate more on driving safely and providing excellent customer service. 
+
+*Greater Revenue and Transparency: By allowing customers to pay with e-wallets, the business may reach a wider market and draw in tech-savvy commuters who favor electronic payment methods. The technology also increases transparency in fare collecting, lowers the possibility of revenue leakage, and makes sure that all fares are correctly recorded and accounted for. 
+
+*Enhanced Passenger Experience: Thanks to the system's user-friendly interface and destination selection function, commuters may now enjoy a convenient and up-to-date commute. By making it simple for commuters to pick their destinations, check fare information, and select their preferred payment method, NOVADECI’s MPUJs may end up attracting more passengers than other forms of transportation and increasing customer satisfaction. 
+
+Therefore, the Smart Fare Collecting System of the Novaliches Development Cooperative (NOVADECI) Transport Service can enhance revenue monitoring and reduce the need for cash. In addition, the system encourages using automated methods that benefit both the company and the Modern Public Utility Jeepney drivers. 
+===4.3.3 Technology Integration===
+A more traditional approach is taking the place of the conventional system, which used conductors and cash payments to collect fares on public transit. The necessity for a more user-friendly and effective fare collection mechanism is what motivated this development. The previous approach had certain disadvantages, including lengthier boarding delays, security threats, and less flexibility for travelers who prefer using digital wallets. 
+
+The new fare collecting system includes electronic wallets and a web-based system, giving customers easier and safer payment options. Additionally, it enables users to quickly choose their destinations using digital interfaces, eliminating the need for physical meeting with collectors and accelerating the boarding procedure. The technology also gathers information on passenger travel, which aids in route and schedule optimization for authorities. 
+
+The overall goal of this transition to advanced fare collecting technologies is to improve operational effectiveness, strengthen revenue security, and improve the customer experience. It is an important step toward upgrading public transit and enhancing everyone's commuting experience. 
+==4.4 Project Overview==
+The Smart Fare Collecting System, which is being presented, presents a contemporary resolution to address the inefficiencies associated with the manual fare-collecting procedure now used by NOVADECI Transport Service. This initiative aims to enhance operational effectiveness, enhance security measures, and promote environmental sustainability by implementing contactless payment systems and integrating real-time fare computation mechanisms. The proposed system aims to include payment kiosks in the Modern Public Utility Jeepneys fleet, enabling passengers to engage in cashless transactions. Furthermore, The project emphasizes using data analytics and security measures, facilitating the real-time monitoring of income and guaranteeing the safety of financial transactions. The system follows NOVADECI's dedication to environmental sustainability by mitigating using paper and advocating for environmentally responsible behaviors. This project signifies a noteworthy advancement in the modernization and streamlining of the fare-collecting procedure, showcasing the commitment of the firm to delivering transportation services that are efficient, safe, and ecologically sustainable. 
+===4.4.1 Project Description===
+This project focuses on the need of the Novaliches Development Cooperative (NOVADECI) transport service to adopt their Modern Public Utility Jeepneys payment system to be more effective on managing and collecting passengers’ fares. This system utilizes advanced technologies to provide passengers with a convenient and secure way to pay their fares. The project will eliminate the need to manually collect fares, which results in a procedure that is not only quicker but also more efficient and dependable. To facilitate the client's fare collection and enhance the service's accessibility, security, and reliability for the client's consumers, a user-friendly and effective system will be created, developed, and implemented. This project seeks to develop an Automated Fare Collection System to provide Modern Public Utility Jeepney drivers and passengers with inconvenient experiences. 
+===4.4.2 Goals and Objectives===
+*To reduce the client's expense in paying wages in utilization by 20% within the first 3 months of implementing the smart fare project. 
+
+*To minimize the losses of fare by 10% within the first 3 months of implementing the smart fare project. 
+
+*To establish a centralized system that allows the client to manage all of the fare related documents from the Smart Fare Device within the first 3 months of implementation of the Smart Fare project. 
+
+*Increase the cash flow by 10% within the first 3 months of implementing the smart fare project. 
+===4.4.3 Project Performance===
+To gauge the project's performance and outcomes, the team will set the following metrics based on ISO 9126: 
+
+===4.4.4 Project Assumptions===
+The following assumptions must be made for the proposed undertaking to be effective: 
+
+*The digital fare system will be compatible with all existing transportation for vehicles and fare collection systems. 
+
+*Costs associated with implementing a smart fare are anticipated to be economically viable and in line with the anticipated rate of return. 
+
+*It will adhere to all mandatory specifications for the market of interest. 
+
+*The project team will efficiently instruct employees and passengers on how to use the smart fare. 
+===4.4.5 Project Constraints===
+Here are the following constraints of the proposed project: 
+
+Smart fare collecting system is only exclusive to the NOVADECI company. 
+
+*Compatibility Constraint: The digital fare system must be compatible with all existing transportation vehicles and fare collection systems. This constraint sets a requirement that the system should seamlessly integrate with various modes of transportation and existing fare collection infrastructure. 
+
+*Cost Constraint: The costs associated with implementing the smart fare system must be economically viable and aligned with the anticipated rate of return. This constraint ensures that the project budget remains within a reasonable range and is justifiable based on the expected financial benefits. 
+
+*Specification Constraint: The smart fare system must adhere to all mandatory specifications for the market of interest. This constraint establishes the need for the system to meet all necessary regulatory requirements, industry standards, and any other relevant specifications in the target market. 
+
+*Training Constraint: The project team must efficiently instruct employees and passengers on how to use the smart fare system. This constraint emphasizes the importance of providing effective training programs and materials to ensure that both employees and passengers can easily understand and use the smart fare system. 
+===4.4.6 Major Project Milestones===
+==4.5 Strategic Alignment==
+==4.6 Cost and Benefit Analysis==
+==4.7 Alternative Analysis==
+=5. Project Charter=
+==5.1 Project Purpose/Justification==
+For the benefit of our client, Novaliches Development Cooperative (NOVADECI), in better managing and organizing the fares for the transportation service, our team will work closely with the client to design, develop, and deploy an efficient and user-friendly system to improve the client's fare collection process and enhance the customers' ease of use, security, and dependability. Lastly, our team will support the client's business objectives and meet customer needs. 
+===5.1.1 Business Need===
+Due to the industry's dynamic nature, NOVADECI Transport Service faces a growing demand for efficient public transportation services. Inefficiencies, operational issues, and consumer dissatisfaction plague the current fare-collecting system. Peak hours can lead to extended waiting times, compromising the customer experience. Fraudulent actions within the manual system pose a significant financial risk, threatening the organization's revenue stream and long-term economic viability. The increasing expenses related to fare-collecting, such as personnel management, also pose challenges. The long-term sustainability of NOVADECI relies on operational optimization and cost-reduction strategies. Customer dissatisfaction with the current system could lead to a decline in ridership and undermine the company's standing as a reliable transportation service provider. Adopting a Smart Fare Collection System is a technical advancement and a strategic need to navigate the changing dynamics of public transportation and maintain a competitive edge. This project addresses this significant business need and aligns NOVADECI with contemporary transportation methodologies. 
+===5.1.2 Business Objectives===
+NOVADECI has established multiple business objectives to steer its operations and accomplish its mission. First, it seeks to promote prudence and savings mobilization among its members, fostering a culture of fiscal responsibility and easing the formation of capital for individuals. In addition, NOVADECI aims to generate funds to lend to its members in support of their productive endeavors and providential requirements. In addition, the organization is committed to providing a vast array of products and services and meeting member needs, including hospitalization, market management, accountancy services, education, funeral arrangements, and transportation facilities.  
+
+NOVADECI seeks to promote and expand additional services that appeal to the requirements of its members, such as enhanced hospitalization services, improved market management systems, dependable accountancy services, quality education, comprehensive memorial services, and convenient transportation options. By actively pursuing these business objectives, NOVADECI intends to contribute to its members' well-being and prosperity by providing financial assistance and essential products and services. 
+==5.2 Project Description==
+This project focuses on the need of the Novaliches Development Cooperative (NOVADECI) transport service to adopt their Modern Public Utility Jeepneys payment system to be more effective on managing and collecting passenger fees with an innovative technology-based system. The project will eliminate the need to manually collect fares, which results in a procedure that is not only quicker but also more efficient and dependable.  
+
+To facilitate the client's fare collection and enhance the service's accessibility, security, and reliability for the client's consumers, a user-friendly and effective system will be created, developed, and implemented. This project seeks to develop an Automated Fare Collection System to provide Modern Public Utility Jeepney drivers and passengers with inconvenient experiences. 
+===5.2.1 Project Objectives===
+A smart fee collecting system's main goal is to increase the effectiveness of fare collection by decreasing passenger queues and facilitating quick vehicle boarding and disembarking. 
+
+The project's goal is to establish a system which NOVADECI Transport Service may use to monitor fare income more effectively, eliminate fare evasion, and lessen acts of fraud, all of which will lead to increased income. 
+===5.2.2 Success Criteria===
+For this proposal to reach its full potential, the following objectives must be observed throughout the execution of the project:  
+
+*Expense Reduction: Achieve a 20% reduction in the client's wage expenses related to fare collection within the first 3 months of implementing the Smart Fare project. 
+
+*Fare Loss Minimization: Successfully reduce fare losses by 10% within the first 3 months of implementing the Smart Fare project. 
+
+*Centralized Document Management: Establish a fully functional centralized system for managing all fare-related documents from the Smart Fare Device within the first 3 months of project implementation. 
+
+*Cash Flow Increase: Realize a 10% increase in cash flow within the first 3 months of implementing the Smart Fare project. 
+
+These success criteria provide clear and measurable objectives for evaluating the project's performance and effectiveness in achieving the specified goals. 
+===5.2.3 Requirements===
+===5.2.4 Constraints===
+Here are the following constraints of the proposed project: 
+
+Smart fare collecting system is only exclusive to the NOVADECI company. 
+
+*Compatibility Constraint: The digital fare system must be compatible with all existing transportation vehicles and fare collection systems. This constraint sets a requirement that the system should seamlessly integrate with various modes of transportation and existing fare collection infrastructure. 
+
+*Cost Constraint: The costs associated with implementing the smart fare system must be economically viable and aligned with the anticipated rate of return. This constraint ensures that the project budget remains within a reasonable range and is justifiable based on the expected financial benefits. 
+
+*Specification Constraint: The smart fare system must adhere to all mandatory specifications for the market of interest. This constraint establishes the need for the system to meet all necessary regulatory requirements, industry standards, and any other relevant specifications in the target market. 
+
+*Training Constraint: The project team must efficiently instruct employees and passengers on how to use the smart fare system. This constraint emphasizes the importance of providing effective training programs and materials to ensure that both employees and passengers can easily understand and use the smart fare system. 
+===5.2.5 Assumptions===
+The following assumptions must be made for the proposed undertaking to be effective: 
+
+*The digital fare system will be compatible with all existing transportation for vehicles and fare collection systems. 
+
+*Costs associated with implementing a smart fare are anticipated to be economically viable and in line with the anticipated rate of return. 
+
+*It will adhere to all mandatory specifications for the market of interest. 
+
+*The project team will efficiently instruct employees and passengers on how to use the smart fare. 
+===5.2.6 Preliminary Scope Statement===
+This project's scope includes developing a system that will collect fare payment alongside its data for the Modern Public Utility Jeepneys of the NOVADECI. The system will consist of the following features:  
+*Implement NFC for the payment method.
+*Monitor the daily income.
+*Monitor the daily and weekly number of passengers.
+*Display the rates of drop-off locations.
+The project will be considered complete upon successful deployment of the Payment system and the features that are expected to be implemented with the project. 
+==5.3 Risks==
+The development of a project involves multiple risks. The following are potential risks that could arise from this project: 
+
+*Data privacy concerns: It is necessary to have proper data security methods, to adhere to regulations regarding privacy, and to establish transparent handling of information guidelines. 
+
+*System Integration Failure: The recently implemented Smart Fare System could cause service interruptions and inconveniences.  
+
+**Network Connectivity Issues: Inconsistent or unstable might interfere with immediate communication between equipment and result in expenditure errors, interruptions, or inaccurate fare estimates. 
+
+Hardware/Software Compatibility problems: With the compatibility across various hardware parts, software variations, or OS versions, which can lead to infrastructure failure or restricted operation. 
+
+*Service Interruptions: May cause passengers to experience difficulties because of unexpected service interruptions, system repairs, or updates that may affect the smart fare collection system's functionality and dependability. 
+==5.4 Project Deliverables==
+==5.5 Summary Milestones Schedule==
+===5.5.1 Budget Summary===
+==5.6 Project Approval Requirements==
+The project sponsor, Mr. Mark Anthony Quinon, will decide if the project is successfully completed based on the fulfillment of every deliverable and objectives as stated in the project charter. Prior going further, any modifications from the agreed-on factors must get the Project Sponsor's approval. The Project Sponsor will be signing off on the project, confirming its authorization and the effective ending of the project, after each deliverable has been fulfilled and all terms were successfully fulfilled.
+==5.7 Project Management Approach==
+==5.8 Project Manager==
+==5.9 Project Technical Approach==
+=PROJECT MANAGEMENT PLANS=
+=6. STAKEHOLDER STRATEGY MANAGEMENT PLANS=
+==6.1 Introduction==
+Organization, monitoring, and improving relationship ties with organizations that fund a company is a necessity. Its importance is being validated and can be shown through systematic identification and thorough investigation into the background of the said stakeholders to tailor the best approach.  
+
+SMART FARE’s Stakeholder Management Strategy set its sight on furthering the connection with the affiliates that would be beneficial for both the stakeholders and the project itself. By making sure that the right steps are being well executed, the project’s success would be highly expected. After ensuring that the needs of the shareholders are met without compromising the project, SMART FARE is on its way to the initial goal. 
+==6.2 Identify Stakeholders==
+The identification of stakeholders for the Smart fare project is a crucial process that can guarantee the involvement and active participation of all important stakeholders throughout the project.  
+
+*NOVADECI Management Team: They are responsible for providing the necessary resources and funding for the project, and their support and involvement are critical for the project's success. 
+
+*Regulatory Authorities: Their involvement is vital as they may impose regulations or standards that could affect the project's implementation. Their feedback and approval may also be necessary before the project can proceed, and compliance reporting may be required throughout the project's lifecycle. 
+
+By adopting this methodology for identifying stakeholders, the Smart fare project team can ensure that all important stakeholders are recognized and engaged throughout the project's lifecycle. This approach will assist in mitigating the likelihood of delays or other impediments to the project's success. 
+==6.3 Key Stakeholders==
+For the NOVADECI Smart fare project, the following stakeholders have been identified as crucial to the project's success: 
+
+*MPUJ Drivers: They play a crucial role in the project's implementation as they will operate the MPUJs (MODERN PUBLIC UTILITY JEEPNEYS) equipped with the Smart fare system. They may require training to use the system effectively, and their feedback on its usability will be essential. 
+
+*Project Team: The project team is essential to developing the Smart Fare System by providing expertise in designing, constructing, and evaluating the system. They collaborate closely with the organization to comprehend the project's requirements, objectives, and scope. They also contribute to the project's planning and execution, ensuring meeting deadlines, budgets, and quality standards. 
+==6.4 Stakeholder Analysis==
+The Stakeholder Analysis process involves categorizing stakeholders according to their level of involvement, interest, and impact on the project's success. The power/influence grid will be utilized to plot stakeholders based on their level of influence and power over the project to identify which stakeholders need more attention and management throughout the project's lifecycle. Furthermore, the stakeholder priority matrix will categorize stakeholders based on their level of interest and impact to help determine which stakeholders need the most attention and resources and will help in developing tailored communication and engagement strategies. 
+===Stakeholder Register===
+{| class="wikitable" style="margin:auto"
+|-
+! Name !! Position !! Internal/External !! Project Roles 
+|-
+| Mr. Mark Anthony Quiñon   || General Manager   || Internal || Key Stakeholder/Project Sponsor || 
+|-
+| Admin || Admin of NOVADECI Transport Service || External || External Users of the system 
+|-
+| Smart Fare Commuters || Commuters|| External || External Users of the system
+|}
+=7. SCOPE MANAGEMENT PLANS=
+==7.1 Introduction==
+A Scope Management Plan is crucial for managing projects, especially in developing a Smart Fare Collection System (SFCS). SFCS is essential in urban transportation to transform fare-collecting procedures, improve user comfort, and increase operational efficiency. A well-defined Scope Management Plan ensures smooth implementation and promotes consensus among stakeholders. This strategy outlines the boundaries, goals, and outcomes of the SFCS project, providing a strategic guide for achieving project success. The plan emphasizes accuracy, flexibility, and ongoing stakeholder involvement to navigate the complexities of system development and deployment.
+==7.2 Scope Management Approach==
+The effective management of scope within a Scrum framework, particularly in the context of a Smart Fare Collection System (SFCS), necessitates incorporating flexibility, cooperation, and iterative planning.  
+
+*Scope Planning Phase 
+
+The first stage of scope management for the Smart Fare project tries to identify stakeholders and the needs and determine the project's goals, specifications, and deliverables. The project’s goal is to develop a Smart Fare System that can monitor earning reports and implement cashless transactions for commuters. The scope statement will list the objectives, needs, and deliverables as well as stakeholders like Smart Fare management, operators, and end users. It will act as a manual for managing and carrying out projects. 
+
+*Scope Verification and Validation 
+
+It is a vital aspect of the scope management process that involves validating the project's scope with stakeholders, including Smart Fare management, operators, and end-users. The primary goal is to ensure that the project's scope meets stakeholders' requirements and expectations. Stakeholders' feedback is collected through meetings, reviews, and presentations to verify that the project's scope aligns with the needs. The verification process ensures that the project's scope is complete, accurate, and current and keeping the project on track. By verifying the project's scope with stakeholders, the project team gains a clear understanding of the objectives and can move forward with confidence. 
+
+*Scope Closing 
+
+It is the last step in the Smart Fare project’s scope management, which involves reviewing and accepting all deliverables to meet the project’s requirements. This step ensures that the project's objectives have been achieved and that all requirements have been met. Deliverables undergo a final review to verify the quality standards, while unfinished work is documented, and a formal closure is carried out to ensure Smart Fare satisfaction. Lessons learned are documented, project documentation is archived, and resources are released. The team can move on to new projects and can use the lessons learned to enhance future project management processes. 
+==7.3 Roles and Responsibilities==
+{| class="wikitable" style="margin:auto"
+|-
+! Name !! Roles !! Responsibilities
+|-
+| Mr. Mark Anthony Quiñon  || Key Stakeholder/ Project Sponsor  || *Determine whether to accept or reject requests for changes to the project's scope. 
+|-
+| Mr. Christopher T. Carpio  || Quality Assurance || *Conducting thorough testing and validation of the system to identify any deviations or gaps in the scope. 
+|-
+| Mr. Christopher T. Carpio  || Project Adviser || *Providing guidance and expertise in defining the project scope and objectives. 
+|-
+| Ronch Amos Chua || Project Manager  || *Collaborating with key stakeholders and project sponsors to clearly define and validate the project scope, objectives, and deliverables. 
+|-
+| April Juliana Balunsong || Product Designer and Researcher  || *Working closely with the project team to develop a clear and detailed design scope statement, outlining the specific design deliverables, requirements, and constraints.
+|-
+| Crisha Maye Baltazar || Product Engineer and Researcher  || *Working closely with the project team to develop a clear and detailed engineering scope statement, outlining the specific engineering deliverables, requirements, and constraints. 
+|-
+| Dominic T. Bacaling || Programmer || *Developing software code and programming solutions that align with the approved scope and meet the project's objectives. 
+|}
+=7.4 Scope Definition=
+This project's scope includes developing a system that will collect fare payment alongside its data for the Modern Public Utility Jeepneys of the NOVADECI. The system will consist of the following features:  
+
+*Implement Point-of-sale (POS): Implement a GCash electronic wallet for contactless and cardless payments. To integrate GCash as payment options for your smart fare project, you must register merchant accounts with both platforms, implement their APIs into your system, and handle server-side and client-side integration, including error handling and security. GCash utilizes DragonPay for its Philippine payment gateway.  
+
+*Monitor the daily income: The team will create a database to contain transaction information, logic to process payments, income calculations and updates based on finalized transactions, and a dashboard from which to view and produce reports. 
+
+*Monitor the daily and weekly number of passengers: Track successful transactions and record passenger information in a database. Implement logic to count and aggregate the number of passengers within daily and weekly intervals and give reporting capabilities or statistics to monitor and show the passenger counts. 
+
+*Display the rates of drop-off locations: Our team will maintain a database or configuration file containing rates for drop-off locations, fetch the relevant rates depending on the specified drop-off location, and display them on the mobile application interface. They will also ensure the rates are updated if any changes are made. 
+
+In terms of programming languages and software the team will use Microsoft Visual Studio as the main programming platform and the languages that will be utilize are: 
+
+*NFC (Near Field Communication) Payment Integration: Utilize Java or Kotlin for Android development to leverage the native NFC capabilities of Android devices, enabling secure payment transactions. 
+
+*Backend Development and Database Management: Firebase can be used for the backend development, implementing business logic, and income monitoring. Realtime Database, such as authentication, cloud functions, hosting, and analytics, making it a comprehensive platform for the development of the app. 
+
+The project will be considered complete upon successful deployment of the Payment system and the features that are expected to be implemented with the project.
+=7.5 Project Scope Statement=
+==7.5.1 Product Scope Description==
+The project aims to develop a comprehensive fare payment system for NOVADECI's Modern Public Utility Jeepneys. The system will enable contactless and cardless payments through NFC technology by implementing GCash electronic wallets. Additionally, it will include features to monitor daily income, estimate passenger pick-up and drop-off times, track the daily and weekly number of passengers, and display drop-off location rates on a mobile application interface. 
+==7.5.2 Product Acceptance Criteria==
+To be accepted as complete, the project must meet the following criteria: 
+
+*Successful deployment of the fare payment system and all specified features. 
+
+*Integration of GCash as payment options with proper server-side and client-side integration, error handling, and security measures. 
+
+*Database implementation to store transaction information, enable payment processing, income calculations, and produce reports. 
+
+*Functioning dashboard to view and generate reports on daily income, passenger pick-up and drop-off locations, and passenger counts. 
+==7.5.3 Product Scope Deliverables==
+*Fully functional fare payment system with NFC integration and support for GCash electronic wallets. 
+
+*Implemented database for transaction information storage, payment processing, income calculations, and reporting. 
+
+*Dashboard interface for viewing and producing reports on daily income, pick-up and drop-off locations, and passenger counts. 
+==7.5.4 Product Exclusions==
+*Hardware procurement of NFC-enabled devices. 
+
+*Network infrastructure setup for data transmission. 
+
+*Development of GCash APIs. 
+
+*Additional features and functionality beyond the specified scope.
+==7.5.5 Project Constraints==
+*Time constraint: The project must be completed within the specified period. 
+
+*Budget constraint: Project costs must be managed within the allocated budget. 
+
+*Resource constraint: Outsourced junior and senior programmers will be involved in the project. 
+==7.5.6 Project Assumptions==
+*The NOVADECI Modern Public Utility Jeepneys will be equipped with the necessary hardware and infrastructure to support payment kiosk methods such as GCash. 
+
+*The project team can construct a powerful database that stores transaction information, processes payments, calculates revenue based on concluded transactions and generates a user-friendly dashboard for viewing and reporting. 
+
+*The project team will create a database to track passenger pick-up and drop-off times, process payments, compute revenue based on finished transactions, and offer a dashboard for monitoring and reporting. 
+
+The project team will implement logic and functionality to track successful transactions, record passenger information, count, and aggregate passengers daily and weekly, and provide reporting capabilities or statistics for monitoring and displaying passenger counts. 
+=7.6 Word Breakdown Structure==
+=7.7 Scope Verification--
+The scope verification is the actual acceptance of project deliverable by the project sponsor. The project team aims to get the deliverables accepted by, first, letting the project sponsor and stakeholders read the project scope statement to know what areas will be included in this projects and what aspects will be excluded. Second, the project team will let the project sponsor and stakeholders assess the project plan and present the framework which comprises the proper structure of deliverables. Third, the project team will then make the actual system test and inspected to investigate any deviations needed. Once the system does not need any further alterations, the project is then open for project sponsor’s and stakeholder’s approval. With that, the system is set to be used on actual MPUJ. 
+=7.8 Scope Control==
+The scope control oversees the changes within the project's scope. The scope control for the Smart Fare project will first entail the progress and direction of the project to evaluate if the objectives, deliverables, and project scope are met. Second, the project manager will review any suggested changes to see how it will enhance or harm the project in terms of the researchers’ project intent, scope, budget, schedule, and availability of resources and additional requirements. Given the situation if the project manager refuses to proceed with the changes, they will have to inform the team, project sponsor, and stakeholder why such request is denied. However, if the proposed changes are considered, the project manager will have to discuss with the rest of the team how the project’s direction will pivot. The project manager will contact the project sponsor and stakeholder to document the suggested changes, reach certain agreements, and further approvals. Consequently, the project manager and the rest of the team will produce solutions and strategies to combat any adverse impact on the project. 
