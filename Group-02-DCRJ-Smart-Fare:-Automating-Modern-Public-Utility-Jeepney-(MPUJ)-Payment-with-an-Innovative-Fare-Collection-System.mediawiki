@@ -4,7 +4,7 @@
 =2. PROJECT MEMBERS=
 ==2.1 Project Professor==
 | NAME | EMAIL |
-| -------- | ------- |
+| --- | ---|
 | Jose Eugenio L. Quesada | jlquesada@student.apc.edu.ph |
 
 ==2.2 Project Adviser==
